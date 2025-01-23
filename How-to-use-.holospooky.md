@@ -5,7 +5,7 @@ pip install holospooky
 ```
 _**(NOTE: some versions require you to type ``pip3`` instead of ``pip``)**_
 
-Next, make a new Python file and import the module:
+Next, make a new Python file and type this in:
 
 ```py
 import holospooky
