@@ -15,7 +15,7 @@ I will be soon updating availability for Xbox, Nintendo, and keyboard users.
 
 
 
-## ACTIVE (but not working)
+## ACTIVE (but not working):
 
 holospooky.webcam()
 access the cozmo webcam! more info will be shown once this command has finished developing.
