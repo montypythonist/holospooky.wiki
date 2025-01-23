@@ -10,8 +10,17 @@ this command simply secures the connection from Cozmo to your program. have it r
 
 
 holospooky.joystick()
-this command lets you use a controller with your Cozmo! at the current moment, you can only pair PS4 controllers (other controllers may work but it hasn't been tested).
-I will be soon updating availability for Xbox, Nintendo, and keyboard users.
+this command lets you use a controller with your Cozmo! at the current moment, you can only use your keyboard and Playstation controllers 
+(Xbox may work but it hasn't been tested.)
+
+Playstation Controls:
+Up arrow = move forward
+Down arrow = move backward
+Left arrow = turn left
+Right arrow = turn right
+
+Left Axis joystick = move head up and down
+Right Axis joystick = move arms up and down
 
 
 
