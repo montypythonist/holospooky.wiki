@@ -1,4 +1,4 @@
-## **YOU WILL NOT BE ABLE TO USE `holospooky.deploy()` UNTIL COMPLETING THIS PROCESS**
+## **THIS PROCESS IS NOT THE SAME AS RUNNING `holospooky.deploy()`. YOU WILL NOT BE ABLE TO USE `holospooky.deploy()` UNTIL COMPLETING THIS PROCESS**
 
 You will need:
 - A personal computer (Windows, Mac, Linux) with WiFi access
