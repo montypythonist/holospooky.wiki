@@ -1,3 +1,4 @@
+## INSTALLING HOLOSPOOKY:
 Using any feature in Holospooky is easy. First import Holospooky using this command in the Terminal:
 
 ```
@@ -9,18 +10,25 @@ Next, make a new Python file and type this in:
 
 ```py
 import holospooky
-```
-
-Next, you will have to type the `holospooky.deploy()` function before typing in other commands to establish a connection to the Cozmo.
-Then type in any command. Here is a list of all commands in Holospooky (insert link here)
-
-Here is an example of what your file could look like:
-
-```py
-import holospooky
 holospooky.deploy()
-holospooky.joystick()
 ```
-(this code will connect to the robot and establish controller connection)
+
 
 We are working on compatibility of these module functions in other files, but for now, this mainly works as a standalone.
+
+
+## ACTIVE WORKING COMMANDS:
+
+`holospooky.deploy()`
+this command begins the program, letting you view the camera and control it with a console controller. you can only use Playstation controllers (Xbox may work but it hasn't been tested.)
+
+**Console Controls:**
+```
+Up arrow = move forward
+Down arrow = move backward
+Left arrow = turn left
+Right arrow = turn right
+Left Axis joystick = move head up and down
+Right Axis joystick = move arms up and down
+```
+
