@@ -1,3 +1,3 @@
 in the rare event that you really like this module (in that case, thank you!), I have a website where I keep little notes of documentation such as updates and progress with all my projects that you may find interesting! I won't be doing any more work on this module (confirmed), as this is essentially my first ever programming project, mainly for learning how to use GitHub and packaging modules. However, I am most likely still working with robots to this day, so if you liked this module, I encourage you to see my other works!
 
-[https://julia-alotoom.carrd.co/](https://montypythonist.carrd.co/)
+[https://montypythonist.carrd.co/](https://montypythonist.carrd.co/)
